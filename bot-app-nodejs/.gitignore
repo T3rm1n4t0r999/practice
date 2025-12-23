@@ -1,0 +1,104 @@
+# Логи
+logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+lerna-debug.log*
+.pnpm-debug.log*
+
+# Директория для запуска
+.pnpm-store/
+
+# Директории зависимостей
+node_modules/
+jspm_packages/
+
+# Папка для зависимостей, создаваемая Yarn
+.yarn/
+.yarn/install-state.gz
+.yarn/unplugged/
+.yarn/build-state.yml
+.yarn/cache/
+
+# Папка для зависимостей, создаваемая pnpm
+.pnpm/
+
+# Папка для зависимостей, создаваемая Bun
+.bun/
+
+# Кэш покрытия кода
+coverage/
+*.lcov
+
+# Папка nyc для тестов
+.nyc_output
+
+# Grunt промежуточные файлы (http://gruntjs.com/)
+.grunt
+
+# Bower зависимости (https://bower.io/)
+bower_components
+
+# Папки сборки
+dist/
+build/
+out/
+.next/
+.nuxt/
+
+# Файлы среды
+.env
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+.env.*.local
+
+# Файлы конфигурации переменных окружения
+!.env.example
+
+# Временные файлы
+tmp/
+temp/
+
+# IDE файлы
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Операционные системные файлы
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+
+# Файлы редактора
+*.sublime-*
+
+# Бинарные файлы
+*.exe
+*.dll
+*.so
+*.dylib
+
+# Unit тесты
+*.junit.xml
+
+# Файлы пакетных менеджеров
+package-lock.json
+yarn.lock
+pnpm-lock.yaml
+bun.lockb
+
+# Файлы конфигурации для eslint, prettier и т.д.
+.eslintcache
+.stylelintcache
+
+# Файлы для TypeScript
+*.tsbuildinfo
